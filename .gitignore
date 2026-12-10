@@ -1,0 +1,9 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & Runtime Data
+node_modules/
+data/
+*.log
